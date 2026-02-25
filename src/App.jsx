@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { useAuth } from './context/AuthContext';
 import { Toaster } from 'sonner';
+import { Analytics } from '@vercel/analytics/react';
 
 import LoginComponent from './pages/auth/Login';
 import RegisterComponent from './pages/auth/Register';
@@ -57,6 +58,7 @@ function App() {
         <Route path="*" element={<Navigate to="/login" replace />} />
       </Routes>
       <Toaster richColors position="top-right" />
+      <Analytics />
     </>
   );
 }

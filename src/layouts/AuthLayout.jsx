@@ -17,11 +17,7 @@ const AuthLayout = ({ title, description, icon, iconColor, children, darkMode, t
       </button>
     </div>
 
-    {/* --- NOVA MARCA D'ÁGUA (Usando Background Image) --- */}
-    <div
-      className="absolute inset-0 z-0 pointer-events-none bg-center bg-no-repeat bg-contain opacity-[0.03] dark:opacity-[0.05] grayscale transform scale-125 transition-opacity duration-300"
-      style={{ backgroundImage: "url('/SITECicone.png')" }}
-    ></div>
+
 
 
     {/* --- CARD DE LOGIN (Fica na frente, z-10) --- */}

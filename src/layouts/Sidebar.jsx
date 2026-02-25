@@ -23,20 +23,29 @@ const Sidebar = ({ user, onLogout, isMobileSidebarOpen, setIsMobileSidebarOpen }
   const navItems = {
     'Gestor': [
       { icon: 'home', label: 'Visão Geral', path: '/dashboard', end: true },
-      { icon: 'folderKanban', label: 'Processos', path: '/dashboard/processos' },
-      { icon: 'pieChart', label: 'Relatórios', path: '/dashboard/relatorios' },
+      { icon: 'layoutGrid', label: 'Processos', path: '/dashboard/processos' },
+      { icon: 'folder', label: 'Documentos', path: '/dashboard/documentos' },
+      { icon: 'calendar', label: 'Agenda', path: '/dashboard/agenda' },
+      { icon: 'users', label: 'Equipe', path: '/dashboard/equipe' },
+      { icon: 'bookOpen', label: 'Wiki', path: '/dashboard/wiki' },
       { icon: 'briefcase', label: 'Ferramentas', path: '/dashboard/ferramentas' },
+      { icon: 'shieldCheck', label: 'Auditoria', path: '/dashboard/auditoria' },
       { icon: 'settings', label: 'Configurações', path: '/dashboard/configuracoes' }
     ],
     'Analista': [
       { icon: 'home', label: 'Visão Geral', path: '/dashboard', end: true },
       { icon: 'folderKanban', label: 'Meus Processos', path: '/dashboard/processos' },
+      { icon: 'folder', label: 'Documentos', path: '/dashboard/documentos' },
+      { icon: 'calendar', label: 'Agenda', path: '/dashboard/agenda' },
+      { icon: 'bookOpen', label: 'Wiki', path: '/dashboard/wiki' },
       { icon: 'briefcase', label: 'Ferramentas', path: '/dashboard/ferramentas' },
       { icon: 'settings', label: 'Configurações', path: '/dashboard/configuracoes' }
     ],
     'Suporte': [
       { icon: 'lifeBuoy', label: 'Tickets', path: '/dashboard', end: true },
       { icon: 'users', label: 'Usuários', path: '/dashboard/usuarios' },
+      { icon: 'bookOpen', label: 'Wiki', path: '/dashboard/wiki' },
+      { icon: 'shieldCheck', label: 'Auditoria', path: '/dashboard/auditoria' },
       { icon: 'briefcase', label: 'Ferramentas', path: '/dashboard/ferramentas' }
     ]
   };
